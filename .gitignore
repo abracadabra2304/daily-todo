@@ -1,0 +1,12 @@
+# Personal data
+*.db
+
+# Build output (PyInstaller)
+build/
+dist/
+*.spec
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
